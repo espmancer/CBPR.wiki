@@ -3,3 +3,4 @@
 Rules and gameplay mechanics will be listed here.
 
 ## Links
+Gameplay[https://github.com/aidenpike/CBPR/wiki/Gameplay]
