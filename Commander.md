@@ -9,4 +9,4 @@ The armor of the commander. This is hit first, and must be 0 before health can b
 ## Commander Damage 
 The damage of the commander. Increases exponentially by 10%.
 ## Commander Morale
-The morale boost from the commander. Increases exponentially by 5%. 
+The morale boost from the commander, which provides a better outcome of winning skirmishes. Increases exponentially by 5%. 
